@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Octonium — Terms of Use</title>
+  <meta name="description" content="Terms of Use for the Octonium mobile application, published by Octocode SARL.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="robots" content="noindex">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --surface: #141414;
+      --border: #242424;
+      --border-strong: #333;
+      --text: #e8e8e8;
+      --text-muted: #888;
+      --text-dim: #555;
+      --accent: #fbbf24;
+      --accent-glow: rgba(251, 191, 36, 0.15);
+      --display: 'Bricolage Grotesque', system-ui, sans-serif;
+      --body: 'Manrope', system-ui, sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--body);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 15% 25%, rgba(251, 191, 36, 0.04) 0%, transparent 35%),
+        radial-gradient(circle at 85% 75%, rgba(251, 191, 36, 0.025) 0%, transparent 45%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 1.6rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* HEADER */
+    header {
+      position: sticky;
+      top: 0;
+      padding: 1.2rem 1.6rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+      background: rgba(10, 10, 10, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 820px;
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .back-link {
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: color 0.2s;
+    }
+
+    .back-link:hover {
+      color: var(--accent);
+    }
+
+    .lang-toggle {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      display: flex;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .lang-toggle button {
+      background: transparent;
+      color: var(--text-muted);
+      border: none;
+      padding: 0.4rem 0.8rem;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: inherit;
+      transition: all 0.2s;
+    }
+
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: var(--bg);
+      font-weight: 700;
+    }
+
+    .lang-toggle button:hover:not(.active) {
+      color: var(--text);
+    }
+
+    /* CONTENT */
+    main {
+      padding: 4rem 0 6rem;
+    }
+
+    .doc-meta {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .doc-meta::before {
+      content: '/';
+      opacity: 0.5;
+    }
+
+    h1 {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      letter-spacing: -0.035em;
+      line-height: 1.05;
+      margin-bottom: 1.5rem;
+    }
+
+    .last-updated {
+      font-family: var(--mono);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: clamp(1.4rem, 3vw, 1.8rem);
+      letter-spacing: -0.02em;
+      margin-top: 3rem;
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+
+    h2 .num {
+      font-family: var(--mono);
+      font-size: 0.8em;
+      font-weight: 400;
+      color: var(--accent);
+      margin-right: 0.5rem;
+    }
+
+    h3 {
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.6rem;
+      color: var(--text);
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: var(--text);
+      font-size: 1rem;
+    }
+
+    p.muted {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    ul {
+      margin: 0.8rem 0 1.5rem 1.5rem;
+      color: var(--text);
+    }
+
+    ul li {
+      margin-bottom: 0.5rem;
+      padding-left: 0.4rem;
+    }
+
+    ul li::marker {
+      color: var(--accent);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s;
+    }
+
+    a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    code {
+      font-family: var(--mono);
+      font-size: 0.88em;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      color: var(--text);
+    }
+
+    .legal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.8rem;
+      margin: 1.5rem 0;
+      font-family: var(--mono);
+      font-size: 0.88rem;
+      line-height: 1.9;
+    }
+
+    .legal-card dt {
+      color: var(--text-dim);
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-top: 1rem;
+    }
+
+    .legal-card dt:first-child {
+      margin-top: 0;
+    }
+
+    .legal-card dd {
+      color: var(--text);
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 0 2.5rem;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    footer a {
+      color: var(--text-muted);
+      border-bottom: 1px dotted var(--text-dim);
+    }
+
+    footer a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    /* LANG SWITCHING */
+    [data-lang="en"] [data-fr],
+    [data-lang="fr"] [data-en] {
+      display: none;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 640px) {
+      header {
+        padding: 1rem 1.2rem;
+      }
+
+      .container {
+        padding: 0 1.2rem;
+      }
+
+      main {
+        padding: 2.5rem 0 4rem;
+      }
+
+      h1 {
+        margin-bottom: 1rem;
+      }
+
+      h2 {
+        margin-top: 2.4rem;
+      }
+
+      .legal-card {
+        padding: 1.3rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="/" class="back-link">
+        ← <span data-fr>octocode</span><span data-en>octocode</span>
+      </a>
+      <div class="lang-toggle">
+        <button data-set-lang="fr" class="active">FR</button>
+        <button data-set-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-meta">
+      <span data-fr>Document légal</span>
+      <span data-en>Legal document</span>
+    </div>
+
+    <h1>
+      <span data-fr>Conditions d'utilisation — Octonium</span>
+      <span data-en>Terms of Use — Octonium</span>
+    </h1>
+
+    <p class="last-updated">
+      <span data-fr>Dernière mise à jour : 10 décembre 2026</span>
+      <span data-en>Last updated: December 10, 2026</span>
+    </p>
+
+    <p class="muted">
+      <span data-fr>Les présentes conditions d'utilisation (les « Conditions ») encadrent votre utilisation de
+        l'application mobile <strong>Octonium</strong> (l'« Application »), éditée par <strong>Octocode</strong>
+        (« nous », « notre »). En créant un compte ou en utilisant l'Application, vous acceptez ces Conditions. Si vous
+        ne les acceptez pas, n'utilisez pas l'Application.</span>
+      <span data-en>These Terms of Use (the "Terms") govern your use of the mobile application
+        <strong>Octonium</strong> (the "App"), published by <strong>Octocode</strong> ("we", "us", "our"). By creating
+        an account or using the App, you agree to these Terms. If you do not agree, do not use the App.</span>
+    </p>
+
+    <h2><span class="num">01.</span>
+      <span data-fr>L'Application</span>
+      <span data-en>The App</span>
+    </h2>
+    <p>
+      <span data-fr>Octonium est une application compagnon pour joueurs de jeux de figurines. Elle permet notamment de
+        créer des listes d'armée, de suivre ses parties, de gérer sa collection et de consulter des statistiques.</span>
+      <span data-en>Octonium is a companion app for tabletop miniature game players. Among other things, it lets you
+        build army lists, track your games, manage your collection and view statistics.</span>
+    </p>
+    <p>
+      <span data-fr>Octonium est une application <strong>non officielle</strong>. Elle n'est ni affiliée, ni approuvée,
+        ni sponsorisée par les éditeurs des jeux concernés. Elle ne remplace pas les règles officielles : en cas de
+        différence, les publications officielles de l'éditeur du jeu font foi.</span>
+      <span data-en>Octonium is an <strong>unofficial</strong> app. It is not affiliated with, endorsed by, or sponsored
+        by the publishers of the games concerned. It does not replace the official rules: if there is any difference,
+        the game publisher's official publications prevail.</span>
+    </p>
+
+    <h2><span class="num">02.</span>
+      <span data-fr>Votre compte</span>
+      <span data-en>Your Account</span>
+    </h2>
+    <ul>
+      <li>
+        <span data-fr>Certaines fonctions demandent un compte. Les informations que vous donnez doivent être
+          exactes.</span>
+        <span data-en>Some features require an account. The information you provide must be accurate.</span>
+      </li>
+      <li>
+        <span data-fr>Vous êtes responsable de la confidentialité de vos identifiants et de l'activité de votre
+          compte.</span>
+        <span data-en>You are responsible for keeping your credentials confidential and for the activity on your
+          account.</span>
+      </li>
+      <li>
+        <span data-fr>Si vous êtes mineur, vous devez avoir l'accord de votre parent ou représentant légal pour utiliser
+          l'Application et pour tout achat.</span>
+        <span data-en>If you are a minor, you must have the consent of your parent or legal guardian to use the App and
+          to make any purchase.</span>
+      </li>
+    </ul>
+
+    <h2><span class="num">03.</span>
+      <span data-fr>Vos contenus</span>
+      <span data-en>Your Content</span>
+    </h2>
+    <p>
+      <span data-fr>Vous restez propriétaire des contenus que vous créez ou envoyez dans l'Application (listes, parties,
+        photos, profil, noms d'équipe ou de club). Vous nous accordez une licence gratuite, non exclusive et mondiale
+        pour héberger, reproduire et afficher ces contenus, dans le seul but de faire fonctionner l'Application et ses
+        fonctions communautaires. Cette licence prend fin quand vous supprimez le contenu ou votre compte, sauf pour
+        les données déjà rendues anonymes ou agrégées.</span>
+      <span data-en>You keep ownership of the content you create or upload in the App (lists, games, photos, profile,
+        team or club names). You grant us a free, non-exclusive, worldwide licence to host, reproduce and display that
+        content, solely to operate the App and its community features. This licence ends when you delete the content or
+        your account, except for data already anonymised or aggregated.</span>
+    </p>
+    <p>
+      <span data-fr>Vous garantissez que vous avez le droit de partager ces contenus, en particulier les photos.</span>
+      <span data-en>You confirm that you have the right to share this content, photos in particular.</span>
+    </p>
+
+    <h2><span class="num">04.</span>
+      <span data-fr>Règles de conduite</span>
+      <span data-en>Rules of Conduct</span>
+    </h2>
+    <p>
+      <span data-fr>En utilisant l'Application, vous vous engagez à ne pas :</span>
+      <span data-en>When using the App, you agree not to:</span>
+    </p>
+    <ul>
+      <li>
+        <span data-fr>publier de contenu illégal, haineux, harcelant, violent, à caractère sexuel ou qui porte atteinte
+          aux droits d'autrui ;</span>
+        <span data-en>post content that is illegal, hateful, harassing, violent, sexual, or that infringes the rights of
+          others;</span>
+      </li>
+      <li>
+        <span data-fr>vous faire passer pour une autre personne ;</span>
+        <span data-en>impersonate another person;</span>
+      </li>
+      <li>
+        <span data-fr>fausser les statistiques ou les classements (parties fictives, comptes multiples) ;</span>
+        <span data-en>distort statistics or leaderboards (fake games, multiple accounts);</span>
+      </li>
+      <li>
+        <span data-fr>extraire massivement les données, contourner les protections ou perturber le service ;</span>
+        <span data-en>scrape data in bulk, bypass protections or disrupt the service;</span>
+      </li>
+      <li>
+        <span data-fr>utiliser l'Application à des fins commerciales sans notre accord écrit.</span>
+        <span data-en>use the App for commercial purposes without our written consent.</span>
+      </li>
+    </ul>
+    <p>
+      <span data-fr>Vous pouvez signaler un contenu ou un joueur depuis l'Application ou par email. Nous pouvons retirer
+        un contenu, et suspendre ou fermer un compte qui ne respecte pas ces Conditions.</span>
+      <span data-en>You can report content or a player from within the App or by email. We may remove content, and
+        suspend or close an account that does not comply with these Terms.</span>
+    </p>
+
+    <h2><span class="num">05.</span>
+      <span data-fr>Premium et achats</span>
+      <span data-en>Premium and Purchases</span>
+    </h2>
+    <p>
+      <span data-fr>L'Application est gratuite. Un abonnement facultatif, « Premium », débloque des fonctions
+        supplémentaires. Le prix et la durée sont affichés dans l'Application avant l'achat.</span>
+      <span data-en>The App is free. An optional "Premium" subscription unlocks additional features. The price and
+        duration are shown in the App before purchase.</span>
+    </p>
+    <ul>
+      <li>
+        <span data-fr><strong>Paiement.</strong> Les achats sont traités par l'App Store d'Apple ou par Google Play,
+          selon votre appareil. Nous ne recevons pas vos données de paiement.</span>
+        <span data-en><strong>Payment.</strong> Purchases are processed by Apple's App Store or Google Play, depending
+          on your device. We do not receive your payment details.</span>
+      </li>
+      <li>
+        <span data-fr><strong>Renouvellement.</strong> L'abonnement se renouvelle automatiquement à la fin de chaque
+          période, sauf si vous le résiliez avant la date de renouvellement.</span>
+        <span data-en><strong>Renewal.</strong> The subscription renews automatically at the end of each period unless
+          you cancel before the renewal date.</span>
+      </li>
+      <li>
+        <span data-fr><strong>Résiliation.</strong> Vous résiliez à tout moment depuis les réglages d'abonnement de
+          votre compte Apple ou Google. Vous gardez l'accès Premium jusqu'à la fin de la période payée.</span>
+        <span data-en><strong>Cancellation.</strong> You can cancel at any time from the subscription settings of your
+          Apple or Google account. You keep Premium access until the end of the paid period.</span>
+      </li>
+      <li>
+        <span data-fr><strong>Remboursement.</strong> Les demandes de remboursement sont traitées par Apple ou Google,
+          selon leurs propres règles.</span>
+        <span data-en><strong>Refunds.</strong> Refund requests are handled by Apple or Google under their own
+          policies.</span>
+      </li>
+    </ul>
+    <p>
+      <span data-fr>Rien dans ces Conditions ne limite les droits que la loi vous accorde en tant que consommateur, y
+        compris, lorsqu'il s'applique, le droit de rétractation.</span>
+      <span data-en>Nothing in these Terms limits the rights the law grants you as a consumer, including, where it
+        applies, the right of withdrawal.</span>
+    </p>
+
+    <h2><span class="num">06.</span>
+      <span data-fr>Objets et monnaie virtuels</span>
+      <span data-en>Virtual Items and Currency</span>
+    </h2>
+    <p>
+      <span data-fr>L'Application peut proposer une monnaie virtuelle, des succès et des éléments cosmétiques (portraits,
+        thèmes, etc.). Ils n'ont aucune valeur monétaire, ne sont ni échangeables contre de l'argent ni transférables,
+        et ne servent que dans l'Application.</span>
+      <span data-en>The App may offer a virtual currency, achievements and cosmetic items (portraits, themes, etc.).
+        They have no monetary value, cannot be exchanged for money or transferred, and can only be used within the
+        App.</span>
+    </p>
+
+    <h2><span class="num">07.</span>
+      <span data-fr>Propriété intellectuelle</span>
+      <span data-en>Intellectual Property</span>
+    </h2>
+    <p>
+      <span data-fr>L'Application, son code, son design et sa marque appartiennent à Octocode. Nous vous accordons un
+        droit personnel, non exclusif et non cessible de l'utiliser, dans le respect de ces Conditions. Les marques,
+        noms et contenus de tiers cités dans l'Application restent la propriété de leurs titulaires respectifs.</span>
+      <span data-en>The App, its code, design and brand belong to Octocode. We grant you a personal, non-exclusive,
+        non-transferable right to use it, in compliance with these Terms. Third-party trademarks, names and content
+        referred to in the App remain the property of their respective owners.</span>
+    </p>
+
+    <h2><span class="num">08.</span>
+      <span data-fr>Disponibilité et responsabilité</span>
+      <span data-en>Availability and Liability</span>
+    </h2>
+    <p>
+      <span data-fr>Nous faisons de notre mieux pour que l'Application soit disponible et que ses données soient
+        exactes. Elle peut toutefois contenir des erreurs ou être interrompue (maintenance, panne, mise à jour). Nous
+        pouvons faire évoluer ou retirer des fonctions.</span>
+      <span data-en>We do our best to keep the App available and its data accurate. It may nevertheless contain errors
+        or be interrupted (maintenance, outage, update). We may change or remove features.</span>
+    </p>
+    <p>
+      <span data-fr>Dans la limite permise par la loi, nous ne sommes pas responsables des dommages indirects liés à
+        l'utilisation de l'Application, par exemple une erreur dans une liste ou un calcul lors d'une partie ou d'un
+        tournoi. Cette limite ne s'applique pas aux garanties légales dont vous bénéficiez en tant que consommateur, ni
+        en cas de faute lourde ou intentionnelle de notre part.</span>
+      <span data-en>To the extent permitted by law, we are not liable for indirect damage arising from the use of the
+        App, for example an error in a list or a calculation during a game or tournament. This limit does not apply to
+        the statutory guarantees you benefit from as a consumer, nor in the event of gross negligence or wilful
+        misconduct on our part.</span>
+    </p>
+
+    <h2><span class="num">09.</span>
+      <span data-fr>Fin d'utilisation</span>
+      <span data-en>Termination</span>
+    </h2>
+    <p>
+      <span data-fr>Vous pouvez arrêter d'utiliser l'Application et supprimer votre compte à tout moment, depuis les
+        réglages de l'Application ou via <a href="/octonium/delete-account/">cette page</a>. Supprimer votre compte ne
+        résilie pas un abonnement en cours : pensez à le résilier auprès d'Apple ou de Google.</span>
+      <span data-en>You can stop using the App and delete your account at any time, from the App's settings or via
+        <a href="/octonium/delete-account/">this page</a>. Deleting your account does not cancel an active
+        subscription: remember to cancel it with Apple or Google.</span>
+    </p>
+
+    <h2><span class="num">10.</span>
+      <span data-fr>Données personnelles</span>
+      <span data-en>Personal Data</span>
+    </h2>
+    <p>
+      <span data-fr>Le traitement de vos données est décrit dans notre <a href="/octonium/privacy/">politique de
+          confidentialité</a>.</span>
+      <span data-en>How we process your data is described in our <a href="/octonium/privacy/">Privacy
+          Policy</a>.</span>
+    </p>
+
+    <h2><span class="num">11.</span>
+      <span data-fr>Modifications de ces Conditions</span>
+      <span data-en>Changes to These Terms</span>
+    </h2>
+    <p>
+      <span data-fr>Nous pouvons mettre à jour ces Conditions. La nouvelle version est publiée sur cette page avec sa
+        date. Pour un changement important, nous vous prévenons par email ou dans l'Application.</span>
+      <span data-en>We may update these Terms. The new version is posted on this page with its date. For a significant
+        change, we will notify you by email or in the App.</span>
+    </p>
+
+    <h2><span class="num">12.</span>
+      <span data-fr>Droit applicable</span>
+      <span data-en>Governing Law</span>
+    </h2>
+    <p>
+      <span data-fr>Ces Conditions sont soumises au droit français. Si vous êtes consommateur, vous gardez la protection
+        des règles impératives du pays où vous résidez. En cas de désaccord, contactez-nous d'abord : nous chercherons
+        une solution amiable. À défaut, les tribunaux compétents sont ceux désignés par la loi.</span>
+      <span data-en>These Terms are governed by French law. If you are a consumer, you keep the protection of the
+        mandatory rules of the country where you live. In the event of a dispute, please contact us first: we will look
+        for an amicable solution. Failing that, the competent courts are those designated by law.</span>
+    </p>
+
+    <h2><span class="num">13.</span>
+      <span data-fr>Nous contacter</span>
+      <span data-en>Contact Us</span>
+    </h2>
+    <p>
+      Email: <a href="mailto:0cto@octocode-dev.com">0cto@octocode-dev.com</a>
+    </p>
+
+    <h2><span class="num">14.</span>
+      <span data-fr>Mentions légales</span>
+      <span data-en>Legal Information</span>
+    </h2>
+
+    <dl class="legal-card">
+      <dt>
+        <span data-fr>Dénomination</span>
+        <span data-en>Company name</span>
+      </dt>
+      <dd>Octocode</dd>
+
+      <dt>
+        <span data-fr>Forme juridique</span>
+        <span data-en>Legal form</span>
+      </dt>
+      <dd>
+        <span data-fr>SARL à associé unique</span>
+        <span data-en>Single-member SARL (limited liability company)</span>
+      </dd>
+
+      <dt>
+        <span data-fr>Capital social</span>
+        <span data-en>Share capital</span>
+      </dt>
+      <dd>1 000,00 €</dd>
+
+      <dt>
+        <span data-fr>Siège social</span>
+        <span data-en>Registered office</span>
+      </dt>
+      <dd>9 route de Quilly, 44130 Bouvron, France</dd>
+
+      <dt>
+        <span data-fr>Immatriculation</span>
+        <span data-en>Registration</span>
+      </dt>
+      <dd>RCS Saint-Nazaire 999 456 460</dd>
+
+      <dt>SIRET</dt>
+      <dd>99945646000016</dd>
+
+      <dt>
+        <span data-fr>TVA intracommunautaire</span>
+        <span data-en>EU VAT</span>
+      </dt>
+      <dd>FR64 999 456 460</dd>
+
+      <dt>
+        <span data-fr>Directeur de la publication</span>
+        <span data-en>Director of publication</span>
+      </dt>
+      <dd>Matthieu Achard</dd>
+
+      <dt>
+        <span data-fr>Hébergeur</span>
+        <span data-en>Host</span>
+      </dt>
+      <dd>GitHub, Inc. — 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA</dd>
+    </dl>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Octocode SARL ·
+      <a href="/">octocode-dev.com</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var langButtons = document.querySelectorAll('[data-set-lang]');
+      var root = document.documentElement;
+
+      function setLang(lang) {
+        root.setAttribute('data-lang', lang);
+        root.setAttribute('lang', lang);
+        langButtons.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-set-lang') === lang);
+        });
+        try { localStorage.setItem('lang', lang); } catch (e) { }
+      }
+
+      langButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLang(btn.getAttribute('data-set-lang'));
+        });
+      });
+
+      try {
+        var saved = localStorage.getItem('lang');
+        if (saved === 'fr' || saved === 'en') setLang(saved);
+      } catch (e) { }
+    })();
+  </script>
+</body>
+
+</html>
